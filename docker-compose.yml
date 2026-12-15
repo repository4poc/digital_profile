@@ -1,0 +1,11 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: ${NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY}
+        NEXT_PUBLIC_GITHUB_TOKEN: ${NEXT_PUBLIC_GITHUB_TOKEN}
+    ports:
+      - '3000:3000'
+    env_file:
+      - .env # runtime: DATABASE_URL, DIRECT_URL, SUPABASE_*, CLERK_SECRET_KEY, ADMIN_USER_ID
