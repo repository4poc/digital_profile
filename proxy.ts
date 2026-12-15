@@ -1,13 +1,6 @@
 import {clerkMiddleware} from '@clerk/nextjs/server';
-import type {NextRequest} from 'next/server';
 
-export async function proxy(
-  request: NextRequest,
-  event: Parameters<ReturnType<typeof clerkMiddleware>>[1],
-) {
-  const middleware = clerkMiddleware();
-  return middleware(request, event);
-}
+export const proxy = clerkMiddleware();
 
 export const config = {
   matcher: [
