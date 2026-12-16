@@ -10,34 +10,37 @@ export const demos = [
   {
     id: 1,
     title: 'E-commerce Application',
-    description: 'An E-Comm Application with shoping cart and payment facility',
+    description:
+      'A full-stack e-commerce application featuring product browsing, shopping cart functionality, and integrated payment processing. Built with a modern web technology stack, it provides a responsive shopping experience with secure authentication, product management, and streamlined checkout.',
     techstack:
-      'Next.js, React, TypeScript, Prisma, Supabase, Node.js, Tailwind CSS, Clerk, PostgreSQL, shadcn/ui, Vercel, Faker Library, Zod Library',
+      'Next.js, React, TypeScript, Node.js, Prisma, Supabase, PostgreSQL, Tailwind CSS, shadcn/ui, Clerk, Zod, Faker.js, Vercel',
     href: '/demos/ecommerce',
   },
   {
     id: 2,
-    title: 'Azure Landing Zone - Hub-Spoke Architecture (Multi-Region)',
+    title: 'Azure Landing Zone – Multi-Region Hub-and-Spoke Architecture',
     description:
-      'A production-ready Azure Landing Zone built with Terraform and a multi-region hub-and-spoke network architecture. It provides a governed foundation for deploying and managing cloud workloads across Azure regions..',
+      'A production-ready Azure Landing Zone implemented using Terraform, providing a secure, scalable, and governed cloud foundation across multiple Azure regions. It follows a hub-and-spoke network architecture with centralized connectivity, security, and network management. The solution incorporates Azure Firewall, Azure Bastion, VPN Gateway/ExpressRoute, VNet Peering, Network Security Groups, Azure Policy, and centralized monitoring to support enterprise-scale cloud deployments.',
     techstack:
-      'Microsoft Azure, Terraform, Azure Virtual Networks, Hub-and-Spoke Networking, VNet Peering, Azure Firewall, Azure Bastion, VPN Gateway / ExpressRoute, Network Security Groups, Azure Policy, Azure Resource Groups, ACR, AKS, Log Analytics Workspace, Virtual Machines, Azure DevOps',
+      'Microsoft Azure, Terraform, Azure Virtual Networks, Hub-and-Spoke Networking, VNet Peering, Azure Firewall, Azure Bastion, VPN Gateway, ExpressRoute, Network Security Groups, Azure Policy, Azure Resource Manager, Azure Container Registry (ACR), Azure Kubernetes Service (AKS), Log Analytics, Azure DevOps',
     href: '/demos/landingzone',
   },
   {
     id: 3,
-    title: 'Customer Support AI Agent',
+    title: 'AI Multi-Agent Research, Development & Code Review Platform',
     description:
-      'The project is based on Apache Spark and Build Custom Machine Learning, Deep Learning, GenAI models and RAG Chatbots.',
-    techstack: '',
-    href: '/demos/customersupportagent',
+      'A Python-based multi-agent AI application built using the CrewAI framework and Model Context Protocol (MCP). It orchestrates specialized AI agents to perform deep research, generate and execute code, and conduct automated code reviews. The platform enables collaborative agent workflows, combining research, reasoning, coding, and quality assurance into an intelligent end-to-end automation system.',
+    techstack:
+      'Python, CrewAI, Multi-Agent Systems, Model Context Protocol (MCP), Generative AI, LLMs, AI Agents, Deep Research, Automated Code Generation, Code Review, Agentic Workflows, RAG',
+    href: 'https://huggingface.co/spaces/varinder2284/crewai_app',
   },
   {
     id: 4,
-    title: 'DataBricks and GenAI',
+    title: 'AI-Powered Azure FinOps & Cloud Cost Optimization Agent',
     description:
-      'The project is based on Apache Spark and Build Custom Machine Learning, Deep Learning, GenAI models and RAG Chatbots.',
-    techstack: 'PySpark, Medallion Architecture, ',
-    href: '/demos/databricks',
+      'An intelligent agentic AI application built with Python and LangChain, integrated with Microsoft Azure Cost Management. It enables users to interact with Azure cost and consumption data through natural language queries, analyze cloud spending trends, identify cost-saving opportunities, and receive actionable optimization recommendations. The application also generates detailed cost analysis and FinOps reports, helping organizations improve cloud cost visibility, optimize resource utilization, and drive continuous cost efficiency.',
+    techstack:
+      'Python, LangChain, Microsoft Azure, Azure IAM, Azure Cost Management, Retrieval-Augmented Generation (RAG), Generative AI, LLMs, AI Agents, Cloud FinOps, Cost Optimization, Automated Reporting',
+    href: 'https://huggingface.co/spaces/varinder2284/finops_agent',
   },
 ];
