@@ -1,20 +1,20 @@
-import { Demo } from '@/utils/demos';
-import { Separator } from '@/components/ui/separator';
+import {Demo} from '@/utils/demos';
+import {Separator} from '@/components/ui/separator';
 import Link from 'next/link';
 
 type DemosListProps = {
   demos: Demo[];
 };
 
-export default function DemosList({ demos }: DemosListProps) {
+export default function DemosList({demos}: DemosListProps) {
   return (
-    <div className='grid grid-cols-1 md:grid-cols-4 gap-10 mt-8'>
+    <div className='grid grid-cols-1 md:grid-cols-2 gap-10 mt-8'>
       {demos.map((demo) => {
         return (
           <Link key={demo.id} href={demo.href}>
             <div
               className='bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-transform hover:-translate-y-2 p-8 flex flex-col items-center text-center'
-              style={{ opacity: '1', transform: 'none' }}
+              style={{opacity: '1', transform: 'none'}}
               key={demo.id}
             >
               <div className='bg-gradient-to-r from-green-400 to-blue-400 text-white rounded-full p-4 mb-4 shadow-lg'>
