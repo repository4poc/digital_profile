@@ -18,21 +18,21 @@ export const demos = [
   },
   {
     id: 2,
-    title: 'AI Multi-Agent Research, Development & Code Review Platform',
-    description:
-      'A Python-based multi-agent AI application built using the CrewAI framework and Model Context Protocol (MCP). It orchestrates specialized AI agents to perform deep research, generate and execute code, and conduct automated code reviews. The platform enables collaborative agent workflows, combining research, reasoning, coding, and quality assurance into an intelligent end-to-end automation system.',
-    techstack:
-      'Python, CrewAI, Multi-Agent Systems, Model Context Protocol (MCP), Generative AI, LLMs, AI Agents, Deep Research, Automated Code Generation, Code Review, Agentic Workflows, RAG',
-    href: 'https://huggingface.co/spaces/varinder2284/crewai_app',
-  },
-  {
-    id: 3,
     title: 'AI-Powered Azure FinOps & Cloud Cost Optimization Agent',
     description:
       'An intelligent agentic AI application built with Python and LangChain, integrated with Microsoft Azure Cost Management. It enables users to interact with Azure cost and consumption data through natural language queries, analyze cloud spending trends, identify cost-saving opportunities, and receive actionable optimization recommendations. The application also generates detailed cost analysis and FinOps reports, helping organizations improve cloud cost visibility, optimize resource utilization, and drive continuous cost efficiency.',
     techstack:
       'Python, LangChain, Microsoft Azure, Azure IAM, Azure Cost Management, Retrieval-Augmented Generation (RAG), Generative AI, LLMs, AI Agents, Cloud FinOps, Cost Optimization, Automated Reporting',
     href: 'https://huggingface.co/spaces/varinder2284/finops_agent',
+  },
+  {
+    id: 3,
+    title: 'AI Multi-Agent Research, Development & Code Review Platform',
+    description:
+      'A Python-based multi-agent AI application built using the CrewAI framework and Model Context Protocol (MCP). It orchestrates specialized AI agents to perform deep research, generate and execute code, and conduct automated code reviews. The platform enables collaborative agent workflows, combining research, reasoning, coding, and quality assurance into an intelligent end-to-end automation system.',
+    techstack:
+      'Python, CrewAI, Multi-Agent Systems, Model Context Protocol (MCP), Generative AI, LLMs, AI Agents, Deep Research, Automated Code Generation, Code Review, Agentic Workflows, RAG',
+    href: 'https://huggingface.co/spaces/varinder2284/crewai_app',
   },
   {
     id: 4,
