@@ -19,7 +19,7 @@ export default function page() {
         </section>
         <div className='flex flex-wrap gap-4'>
           <a
-            href='/request-demo'
+            href='https://www.linkedin.com/in/cloud-varindergupta'
             className='inline-flex items-center rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700'
           >
             Request a Demo
