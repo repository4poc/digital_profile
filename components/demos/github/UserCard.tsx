@@ -1,4 +1,4 @@
-import { Button } from '@/components/ui/button';
+import {Button} from '@/components/ui/button';
 import {
   Card,
   CardTitle,
@@ -13,7 +13,7 @@ type UserCardProps = {
   url: string;
 };
 
-const UserCard = ({ avatarUrl, name, bio, url }: UserCardProps) => {
+const UserCard = ({avatarUrl, name, bio, url}: UserCardProps) => {
   return (
     <Card className='w-full lg:w-1/2 mb-8'>
       <CardHeader className='flex-row gap-x-8 items-center'>
@@ -27,10 +27,12 @@ const UserCard = ({ avatarUrl, name, bio, url }: UserCardProps) => {
           <CardDescription>
             {bio || 'Passionate about coding and technology'}
           </CardDescription>
-          <Button size='sm' className='w-1/2 mt-2'>
-            <a href={url} target='_blank' rel='noreferrer'>
-              Follow
-            </a>
+          <Button
+            size='sm'
+            className='w-1/2 mt-2'
+            onClick={() => window.open(url, '_blank', 'noopener,noreferrer')}
+          >
+            Follow
           </Button>
         </div>
       </CardHeader>
