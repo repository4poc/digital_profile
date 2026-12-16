@@ -53,4 +53,14 @@ export const demos = [
       'Microsoft Azure, Azure Kubernetes Service (AKS), Azure DevOps, GitHub Actions, CI/CD, GitOps, Argo CD, Helm Charts, Kubernetes, Docker, Azure Container Registry (ACR), NGINX Ingress Controller, Kubernetes Ingress, HTTP/HTTPS Routing, TLS Termination, YAML, Infrastructure as Code, Automated Deployment, Continuous Delivery',
     href: '/demos/aks-gitops',
   },
+  {
+    id: 6,
+    title:
+      '.NET Agentic AI Platform – Multi-Agent Orchestration with MCP on Azure',
+    description:
+      'A cloud-native Agentic AI platform built with .NET and Microsoft Agent Framework, featuring a centralized AI orchestrator that coordinates multiple specialized agents through Model Context Protocol (MCP) endpoints. The platform includes a Cost Management Agent for Azure cost analysis and optimization, an AKS Debugger Agent for Kubernetes troubleshooting and diagnostics, and a Document Manager Agent for intelligent document ingestion, management, and retrieval. The solution integrates Azure Storage Accounts, Azure Data Lake Storage Gen2, and Azure AI Search to provide scalable document storage, metadata management, indexing, and retrieval-augmented generation (RAG) capabilities. The orchestrator interprets user requests, determines the appropriate agent, coordinates agent execution, and aggregates responses into actionable results. Multiple MCP endpoints expose agent capabilities through standardized tool interfaces, enabling extensibility and interoperability. Built using .NET, Microsoft Agent Framework, MCP, Azure services, and AKS, the platform demonstrates enterprise-ready multi-agent architecture, intelligent automation, cloud resource management, and scalable AI-powered workflows.',
+    techstack:
+      '.NET, C#, Microsoft Agent Framework, Agentic AI, Multi-Agent Orchestration, Model Context Protocol (MCP), MCP Servers, MCP Endpoints, Azure Kubernetes Service (AKS), Azure Storage Accounts, Azure Data Lake Storage Gen2, Azure AI Search, RAG, Document Intelligence, Metadata Management, Azure, REST APIs, Docker, Kubernetes, Cloud-Native Architecture',
+    href: '/demos/agenticai',
+  },
 ];
