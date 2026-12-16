@@ -6,15 +6,6 @@ const screenshots = [
     src: '/images/agentic-ai-architecture.png',
     alt: 'Agentic AI multi-agent orchestration architecture',
   },
-  /*
-  {
-    src: '/images/agentic-ai-mcp.png',
-    alt: 'MCP endpoints and specialized AI agents',
-  },
-  {
-    src: '/images/agentic-ai-document-management.png',
-    alt: 'Azure document management and AI search integration',
-  },*/
 ];
 
 export default function Page() {
