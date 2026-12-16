@@ -43,4 +43,14 @@ export const demos = [
       'Next.js, React, TypeScript, Node.js, Prisma, Supabase, PostgreSQL, Tailwind CSS, shadcn/ui, Clerk, Zod, Faker.js, Vercel',
     href: '/demos/ecommerce',
   },
+  {
+    id: 5,
+    title:
+      'End-to-End CI/CD & GitOps Deployment on Azure Kubernetes Service (AKS)',
+    description:
+      'An end-to-end cloud-native CI/CD and GitOps implementation on Azure Kubernetes Service (AKS), automating application build, testing, containerization, and deployment. The solution uses Azure DevOps/GitHub Actions pipelines to build and publish Docker images to Azure Container Registry (ACR), while Helm charts provide reusable and configurable Kubernetes deployments across multiple environments. GitOps practices enable declarative deployment management, automated synchronization, version-controlled configuration, and continuous delivery to AKS using Argo CD. NGINX Ingress Controller manages external HTTP/HTTPS traffic, ingress routing, host-based and path-based routing, and application access within the Kubernetes cluster. The platform incorporates Kubernetes best practices, deployment validation, rollback strategies, TLS termination, and environment-specific configurations to deliver reliable, repeatable, secure, and scalable application deployments.',
+    techstack:
+      'Microsoft Azure, Azure Kubernetes Service (AKS), Azure DevOps, GitHub Actions, CI/CD, GitOps, Argo CD, Helm Charts, Kubernetes, Docker, Azure Container Registry (ACR), NGINX Ingress Controller, Kubernetes Ingress, HTTP/HTTPS Routing, TLS Termination, YAML, Infrastructure as Code, Automated Deployment, Continuous Delivery',
+    href: '/demos/aks-gitops',
+  },
 ];
